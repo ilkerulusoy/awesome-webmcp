@@ -70,6 +70,7 @@ WebMCP was launched as a W3C Draft Community Group Report on **February 10, 2026
 - [WebMCP-org/webmcp-sh](https://github.com/WebMCP-org/webmcp-sh) — Web-based MCP playground for testing and developing MCP servers and clients in the browser.
 - [Halmob Contact Page – Live WebMCP Example](https://halmob.com/contact) — Real-world contact form with WebMCP implemented; AI agents on Chrome 146+ can discover and submit it via both declarative and imperative pathways.
 - [nearform/web-agents – GitHub](https://github.com/nearform/web-agents) — Agents in the browser combining WebMCP and Chrome's Prompt API to demonstrate how a local on-device model can interact with page-level WebMCP tools.
+- [Try WebMCP – MergeSafe](https://mergesafe.dev/try-webmcp/) — Interactive hotel booking playground demonstrating six WebMCP tools, an integrated Inspector, native and polyfill support, and user confirmation for simulated reservations.
 
 ## Tutorials & Guides
 
